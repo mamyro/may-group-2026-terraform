@@ -1,0 +1,12 @@
+
+
+usa:
+  illinois: 
+    chicago: 
+      peterson_ave
+  ohio:
+     columbus
+
+canada: ontario
+
+fruits: [apple, banana, orange]
